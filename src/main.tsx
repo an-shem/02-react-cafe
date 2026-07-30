@@ -1,7 +1,8 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import './main.css';
 import App from './components/App/App.tsx';
+import 'modern-normalize';
+import './main.css';
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
